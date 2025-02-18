@@ -1,6 +1,6 @@
-## RS-485 Controller
+## [RS-485](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/What-is-RS%E2%80%90485%3F) Controller
 
-The ESPuno Pi Zero uses a ChipAnalog CS485 device, which supports the following features:
+The **ESPuno Pi Zero** uses a ChipAnalog CS485 device, which supports the following features:
 
 * Half-duplex RS-485 transceiver
 * 3V3 operation and interface
@@ -16,7 +16,7 @@ The ESPuno Pi Zero uses a ChipAnalog CS485 device, which supports the following 
 
 The ESP32-C6 chip has 2 UART controllers (also referred to as port), each featuring an identical set of registers to simplify programming and for more flexibility.   One of these is used for RS-485 or Raspberry Pi header TXD/RXD.   One is used for Type C Communications.
 
-The ESP32-C6 UART 1 is used on the ESPuno Pi Zero to interface to the ChipAnalog CS485 for RS-485 communications.  This UART is standard 3V3 TTL levels.
+The ESP32-C6 UART 1 is used on the **ESPuno Pi Zero** to interface to the ChipAnalog CS485 for RS-485 communications.  This UART is standard 3V3 TTL levels.
 
 Connections for the RS-485 control are:
 
@@ -35,18 +35,18 @@ _Example config code for this could be:_
 
 **Note**: This UART is shared with the Raspberry Pi header TXD (pin 8 Pi GP14) and RXD (pin 10 Pi GP15).  
 
-To enable the Raspberry Pi header connections, you will need to swap the solder pads over on the PCB Pad jumpers.
+To enable the Raspberry Pi header connections on the **ESPuno Pi Zero**, you will need to swap the solder pads over on the PCB Pad jumpers.
 
 In order to provide flexibility, the Raspberry Pi header UART connections automatically have the TXD and RXD pull ups disabled when swapping over the solder pads from the RS-485 to the Raspberry Pi Header.  The internal ESP32-C6 GPIO pull-ups could then optionally be used.
 
 ## RS-485 Interface
 
-The ESPuno Pi Zero features a three-pin header.   This includes the standard RS-485 A and B terminals, plus an optional use, cable screen ground if required.   
+The **ESPuno Pi Zero** features a three-pin header.   This includes the standard RS-485 A and B terminals, plus an optional use, cable screen ground if required.   
 
 All three connections are protected via a dual TVS 7A 150W Bidirectional ESD and Surge Protection diode, SM712.  This device provides additional protection for long distance cables and industrial use, of up to 30 kV.
 
 ## RS-485 Line Termination
 
-The ESPuno Pi Zero has a built-in end of line 120-ohm termination resistor, fitted as standard.
+The **ESPuno Pi Zero** has a built-in end of line 120-ohm termination resistor, fitted as standard.
 
-In normal operation, the ESPuno Pi Zero would be expected to be at one end of the line.  However, if this is not the case, you may make use of a PCB Pad jumper, to disable the line resistor.  Simply cut the jumper pad track to disable the resistor, or solder the jumper pad to re-enable the termination resistor.
+In normal operation, the **ESPuno Pi Zero** would be expected to be at one end of the line.  However, if this is not the case, you may make use of a PCB Pad jumper, to disable the line resistor.  Simply cut the jumper pad track to disable the resistor, or solder the jumper pad to re-enable the termination resistor.
