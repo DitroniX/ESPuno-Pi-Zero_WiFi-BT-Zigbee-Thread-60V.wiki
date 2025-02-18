@@ -19,3 +19,6 @@ RS-485 is a form of serial communications protocol, similar to RS-232 but with t
 * Maybe used with many different protocols, such as Modbus or ASCII
 * Uses symmetric signalling
 * Typical connections are marked A and B and the wires are not crossed.  It is important that all device A’s are connected to the same electrical wire and equally it is important that B’s are all connected to the same electrical wire
+
+The **ESPuno Pi Zero** has a [RS-485 Interface](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/ESPuno-Pi-Zero-RS%E2%80%90485) included, in order to allow easy interfacing to a wide range of products, both within Consumer Electronics, Industry, Farming, Manufacturing and Energy Monitoring Systems.
+
