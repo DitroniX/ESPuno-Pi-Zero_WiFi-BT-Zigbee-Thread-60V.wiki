@@ -5,8 +5,11 @@ Grove Ecosystem provides a standardized modular, easy to use, prototyping system
 The connections are:
 
 Pin 1	I2C SCL > ESP32-C6 GP7
+
 Pin 2	I2C SDA > ESP32-C6 GP6
+
 Pin 3	VCC 3V3
+
 Pin 4	GND
 
 Further information on Grove Ecosystem maybe found [Grove Ecosystem](https://wiki.seeedstudio.com/Grove_System/)
