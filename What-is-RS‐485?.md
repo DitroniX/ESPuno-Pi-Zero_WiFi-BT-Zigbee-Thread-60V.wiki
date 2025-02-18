@@ -1,5 +1,3 @@
-# What is RS-485?
-
 RS-485 is a form of serial communications protocol, similar to RS-232 but with the major difference.
 
 **RS-485:**
