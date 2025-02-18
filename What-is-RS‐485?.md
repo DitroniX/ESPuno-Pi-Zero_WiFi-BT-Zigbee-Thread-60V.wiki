@@ -1,0 +1,23 @@
+# What is RS-485?
+
+RS-485 is a form of serial communications protocol, similar to RS-232 but with the major difference.
+
+**RS-485:**
+* Uses only two wires, balanced electrical signaling, typically twisted using a twisted pair cable
+* Is not the protocol but specifies the electrical characteristics such as voltage and signals
+* Allows for many devices to be connected on the same two wires, or ‘bus’
+* Connected devices each have a separate address
+* Is much more robust and can reliably transmit data between devices, even when signals are degraded
+* Is an industry standard 
+* Is used in many Energy monitoring devices such as meters, inverters, solar chargers etc. 
+* Provides typically half-duplex multi-point communications 
+* Has a cable distance limit of up to 1200 metres, or 4000 feet
+* Has a data rate speed of up to 10 Mbit/s but as the baud rate (data transmission speed) increases, the maximum achievable distance obviously decreases
+* Normally 9,600 Bit/s (Baud), is used but could be up to 19,200 Bit/s (Baud)
+* Ground should not be used as a reference due to differences in ground potentials between balanced signal nodes
+* Requires a termination resistor at both ends of the line.  This minimises signal reflection and is typically 120 ohms each end
+* Devices in-between the two end devices, do not a termination resistor fitted
+* Correct name for the standard is actually TIA-485-A, but it is commonly known as RS-485
+* Maybe used with many different protocols, such as Modbus or ASCII
+* Uses symmetric signalling
+* Typical connections are marked A and B and the wires are not crossed.  It is important that all device A’s are connected to the same electrical wire and equally it is important that B’s are all connected to the same electrical wire
