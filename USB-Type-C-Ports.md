@@ -13,6 +13,8 @@ The **ESPuno Pi Zero** has two USB Type C connectors:
    
  -  Auto control of the Reset and Programming mode is included.  This
    enables you to flash the board, without having to press any buttons
+
+ -  Fast upload speed of 921,600 Baud
    
  -  This port maybe used at the same time as an External high voltage DC
    input and is protected by diodes
