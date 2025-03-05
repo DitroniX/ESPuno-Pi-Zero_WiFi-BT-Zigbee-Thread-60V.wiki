@@ -45,7 +45,19 @@ The **ESPuno Pi Zero** features a three-pin header.   This includes the standard
 
 All three connections are protected via a dual TVS 7A 150W Bidirectional ESD and Surge Protection diode, SM712.  This device provides additional protection for long distance cables and industrial use, of up to 30 kV.
 
+**Half and Full Duplex**
+
+Half Duplex essentially means that data can only pass in one direction at a time. In this configuration both TX and RX signals share a single pair of wires. This can save in installation costs and is the most popular method used.
+
+Full Duplex essentially means that data can pass simultaneously both to, and from, the connected devices. In this configuration, it requires two pairs (4 wires).  One pair to Transmit and one pair to Receive. The computer, or master, alone controls the TX transmit line. It sends out a message which includes a 'device address'. The addressed device alone replies by driving the RX line.
+
 ## RS-485 Line Termination
+
+**Cable reflections** 
+
+When a signal is sent down a cable there will be a reflection voltage which returns along the cable. This reflection increases in level as signal edges get faster and cable lines get longer. This can be minimised by terminating the ends of the line with the characteristic impedance of the system. This is 120 ohm at each end, for RS485.
+
+**Terminating Resistor** 
 
 The **ESPuno Pi Zero** has a built-in end of line 120-ohm termination resistor, fitted as standard.
 
