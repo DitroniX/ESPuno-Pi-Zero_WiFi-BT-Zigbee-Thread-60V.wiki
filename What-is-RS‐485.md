@@ -20,9 +20,17 @@ RS-485 is a form of serial communications protocol, similar to RS-232 but with t
 * Uses symmetric signaling
 * Typical connections are marked A and B and the wires are not crossed over.  It is important that all device A’s are connected to the same electrical wire and equally it is important that B’s are all connected to the same electrical wire
 
+**Half and Full Duplex**
+
+Half Duplex essentially means that data can only pass in one direction at a time. In this configuration both TX and RX signals share a single pair of wires. This can save in installation costs and is the most popular method used.
+
+Full Duplex essentially means that data can pass simultaneously both to, and from, the connected devices. In this configuration, it requires two pairs (4 wires).  One pair to Transmit and one pair to Receive. The computer, or master, alone controls the TX transmit line. It sends out a message which includes a 'device address'. The addressed device alone replies by driving the RX line.
+
 **Cable reflections.** 
+
 When a signal is sent down a cable there will be a reflection voltage which returns along the cable. This reflection increases in level as signal edges get faster and cable lines get longer. This can be minimised by terminating the ends of the line with the characteristic impedance of the system. This is 120 ohm at each end, for RS485.
 
 **Interface**
+
 The **ESPuno Pi Zero** has a [RS-485 Interface](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/ESPuno-Pi-Zero-RS%E2%80%90485) included, in order to allow easy interfacing to a wide range of products, both within Consumer Electronics, Industry, Farming, Manufacturing and Energy Monitoring Systems.
 
