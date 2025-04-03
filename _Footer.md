@@ -5,7 +5,7 @@ Additional information, and other technical details on this project, maybe found
 
 **Repository Folders**
 
- - **Code** *(Code examples for Raspberry, Arduino  IDE and PlatformIO)*
+ - **Code** *(Code examples for Raspberry Pi, Arduino  IDE, PlatformIO, Python etc.)*
  -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
  - **Certification** *(Related Repository Project or Part, Certification Information)*
 
@@ -36,4 +36,4 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
+![DitroniX Supporting STEM](https://github.com/DitroniX/DitroniX/blob/main/Files/STEM%20Learning.png)
