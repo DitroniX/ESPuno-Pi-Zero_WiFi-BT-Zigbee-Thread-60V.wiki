@@ -24,8 +24,8 @@ XLR is an acronym for eXternal Line Return.
 
 The connector used on most DMX lighting is based on the 3-pin XLR plug and socket.
 
-* DMX XLR Female socket - outputs the data
-* DMX XLR Male plug - inputs the data
+* DMX XLR Female (socket) - outputs the data   This is the DMX output on the rear of controllers.
+* DMX XLR Male (plug/pins) - inputs the data. This is the DMX input on the rear of lighting.
 
 ## XLR Cables
 
