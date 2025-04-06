@@ -10,7 +10,7 @@ DMX is a client/server data communications protocol in the application layer. On
 
 The DMX technology is able to control up to 512 devices, or distinct parameters, hence DMX512.  This large device number allows the control complex and very large lighting systems and rigs.
 
-The lighting industry adopter the DMX512 protocol due to its simplicity and ability to unify a single lighting standard.
+The lighting industry adopted the DMX512 protocol due to its simplicity and ability to unify a single lighting standard.
 
 **Data**
 
@@ -24,8 +24,8 @@ XLR is an acronym for eXternal Line Return.
 
 The connector used on most DMX lighting is based on the 3-pin XLR plug and socket.
 
-* XLR Female socket - outputs the data
-* XLR Male plug - inputs the data
+* DMX XLR Female socket - outputs the data
+* DMX XLR Male plug - inputs the data
 
 ## XLR Cables
 
