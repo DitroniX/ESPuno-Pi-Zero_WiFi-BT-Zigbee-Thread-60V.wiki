@@ -58,4 +58,17 @@ The connections pins are:
  2. Data - (A)
  3. Data + (B)
 
+## Terminators
+
+Every DMX install should be properly terminated with a 120 Ohm Terminating Resistor.  This is ONLY at the end of the line (far end).
+
+If the terminating resistor is not added, the DMX signal can bounce, or reflect, the signal back and cause interference or data corruption.
+
+Some lights have a termination, or end of line, switch.  This effectively switches in a 120 Ohm resistor across the A B data pair.  
+
+**Important:** Do not switch this termination on, on every light, as this will cause lighting system instability and data corruption.  This is because you are effectively paralleling the 120 Ohm resistors and causing a very low impedance.  Basic ohms law.
+
+If you have a long run or large lighting rig, DMX Terminators are available, which are effectively a 3-Pin XLR Plug with 120 Ohm Resistor inside.
+
+Fitting, or switching in a DMX terminator at the end of the line will improve the signal transmission quality and reliability of the system and ensure the normal operation of the lighting setup.
 
