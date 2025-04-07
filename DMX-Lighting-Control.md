@@ -74,7 +74,7 @@ Fitting, or switching in a DMX terminator at the end of the line will improve th
 
 ## Baud Rate
 
-DMX uses an unusual Baud rate of 250,000 with no parity and two stop bits. This means each bit is 4uS (micro seconds), long. 
+DMX uses an unusual Baud rate of 250,000 (250 kbit/s), with no parity and two stop bits. This means each bit is 4uS (micro seconds), long. 
 
 Each frame is 11 bits in length. The start bit, and then eight bits in the byte, and the two stop bits.
 
