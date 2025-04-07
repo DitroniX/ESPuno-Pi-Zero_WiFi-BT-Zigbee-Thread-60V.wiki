@@ -72,3 +72,12 @@ If you have a long run or large lighting rig, DMX Terminators are available, whi
 
 Fitting, or switching in a DMX terminator at the end of the line will improve the signal transmission quality and reliability of the system and ensure the normal operation of the lighting setup.
 
+## Baud Rate
+
+DMX uses an unusual Baud rate of 250,000 with no parity and two stop bits. This means each bit is 4uS (micro seconds), long. 
+
+Each frame is 11 bits in length. The start bit, and then eight bits in the byte, and the two stop bits.
+
+In order to begin a transmission, the master must send a break (line low), and then a mark (line high).
+
+The default state of the DMX bus is high on A (-), and low on B (+).
