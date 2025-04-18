@@ -2,7 +2,9 @@ PlatformIO Framework for the ESP32-C6 can now support either Arduino, or ESPIDF,
 
 ## Versions
 
-Currently Espressif Arduino 3.2.0 and IDF 5.4.1   _Many thanks to Jason, and the pioarduino team, for all this background work to achieve this._
+Currently Espressif Arduino 3.2.0 and IDF 5.4.1   
+
+_Many thanks to Jason, and the pioarduino team, for all this background work to achieve this._
 
 ## Simple Changes to platformio.ini
 
