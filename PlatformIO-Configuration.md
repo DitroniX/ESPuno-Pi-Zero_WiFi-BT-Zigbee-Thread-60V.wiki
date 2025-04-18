@@ -1,18 +1,41 @@
-The standard platformio.ini configuration is:
+PlatformIO Framework for the ESP32-C6 can now support either Arduino, or ESPIDF, using the updated ESP32 Driver: https://github.com/pioarduino/platform-espressif32
 
-> [env:esp32-c6-devkitm-1]
+Currently Espressif Arduino 3.2.0 and IDF 5.4.1
 
-> platform = espressif32
+Simply change platformio.ini:
 
-> board = esp32-c6-devkitm-1
+`[env:esp32-c6-devkitm-1]`
 
-> framework = espidf
+`platform = espressif32`
 
-Although Arduino IDE supports the ESP32-C6 Arduino Framework, PlatformIO currently only supports ESP-IDF
+`board = esp32-c6-devkitm-1`
+
+`framework = espidf`
 
 
-Other DEVKIT board configurations which maybe used include:
+to 
 
-1. Beetle ESP32 C6 Mini
+`[env:esp32-c6-devkitm-1]`
 
-1. DFRobot ESP32-C6 Beetle Board
+`platform = https://github.com/pioarduino/platform-espressif32/releases/download/stable/platform-espressif32.zip`
+
+`board = esp32-c6-devkitm-1`
+
+`framework = arduino`
+
+***
+
+platform = https://github.com/pioarduino/platform-espressif32/releases/download/stable/platform-espressif32.zip
+
+***
+
+
+Once the PlatformIO has installed and updated, you can revert to the below:
+
+`[env:esp32-c6-devkitm-1]`
+
+`platform = espressif32`
+
+`board = esp32-c6-devkitm-1`
+
+`framework = arduino`
