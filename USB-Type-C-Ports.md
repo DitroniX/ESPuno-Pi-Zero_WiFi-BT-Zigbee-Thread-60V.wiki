@@ -1,4 +1,8 @@
-The **ESPuno Pi Zero** has two USB Type C connectors:
+The **ESPuno Pi Zero** has two USB Type C connectors
+
+Both USB Interfaces provide a COM port on the host PC and either can be used for flashing the board.
+
+Either USB Port can also power 5V to the board.
 
 # **UART Com Port**
 
