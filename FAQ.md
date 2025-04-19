@@ -2,13 +2,23 @@
 
 ## What is the Maximum DC Voltage the ESPuno Pi Zero can run from?
 
-The SMPS (Switch Mode Power Supply), is rated at 80V.  With the Low Voltage Directive in mind, the maximum working voltage is 75V DC.
+The SMPS (Switch Mode Power Supply), is rated at a absolutely maximum of 80V.  
+
+With the Low Voltage Directive in mind, the maximum working voltage is 75V DC.
 
 In order to provide, or maintain, some headroom, the ESPuno Pi Zero is advertised from 5V to 60V DC.
 
 ## As the ESPuno Pi Zero can operate from up to 60V, are the GPIO's capable of supporting this?
 
 No.  The board MCU and interfaces all run at 3V3.  The PCA9671 GPIO's are all 5V Tolerant.
+
+## Can a Raspberry PiHat be sued with the ESPuno Pi Zero?
+
+Yes.  The I2C and SPI bus are directly connected to the ESP32-C6.
+
+The GPIO's are connected to the PCA9671 GPIO Expander, which means the GPIOs are controlled from the ESP32-C6.
+
+You are able to write Arduino or ESP32 code to communicate with PiHats, in much the same way as on a Raspberry Pi.
 
 ## What voltage does the RS-485 Interface run at?
 
@@ -18,7 +28,7 @@ The RS-485 UART is powered from 3V3.  The [RS-485 Interface](https://github.com/
 
 RS-485 operates on a 'floating' differential pair (A and B), which means it has no reference to ground.
 
-The RS-45 ground is simply for connecting any cable shields to ground, where needed.  Typically this is for DMX for example.
+The RS-485 ground is simply for connecting any cable shields to ground, where needed.  Typically this is for DMX for example.
 
 ## Grove Interface Voltages
 
@@ -38,4 +48,41 @@ All of the mounting holes are connected to the boards ground.
 
 ## Do I need an interface to connect my DMX lights to the board?
 
-No.  You can directly wire the RS-485 interface to the DMX Interface.  [Further information.](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/DMX-Lighting-Control)
+No you do not.  You can directly wire the RS-485 interface (Aa and B), to the DMX XLR Interface.  [Further information.](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/DMX-Lighting-Control)
+
+## Can I power the ESPuno Pi Zero from 3V3?
+
+Yes you can power the board directly from an external 3V3, to either:
+
+ - The Grove Interface connector 
+ - Pi Header. 3V3, pins 1 or17
+
+The only component which will not function, is the RGB LED, as this needs 5V power.
+
+## Can I power the ESPuno Pi Zero from 5V?
+
+Yes you can power the board directly from 5V, to either:
+
+ - The High Voltage DC input 
+ - Either Type C USB inputs 
+ - The Pi Header 5V, pins 2 or 4
+
+Using either the Grove Interface connector or the Pi Header, you power the board directly from an external 3V3. 
+The only component which will not function, is the RGB LED, as this needs 5V.
+
+## How may SPI connections do I have?
+
+The SPI interface uses MOSI, MISI, SCLK, and a separate Chip Select per device.
+
+By default, the ESPuno Pi Zero has TWO Chip Selects which are /CE0 and /CS1.  These are Pi Header pins 24 and 26.
+
+As the Chip Select is in effect a GPIO, you could use any of the other spare GPIOs as a chip select.
+
+Depending on your design, you could interface up to 17 SPI devices from the available GPIOs.
+
+## Is the Grove Interface I2C on the same bus as the on-board devices?
+
+Yes, the board has a common I2C bus.
+
+
+
