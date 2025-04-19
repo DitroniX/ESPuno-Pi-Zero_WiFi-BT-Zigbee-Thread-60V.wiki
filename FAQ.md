@@ -12,7 +12,7 @@ In order to provide, or maintain, some headroom, the ESPuno Pi Zero is advertise
 
 No.  The board MCU and interfaces all run at 3V3.  The PCA9671 GPIO's are all 5V Tolerant.
 
-## Can a Raspberry PiHat be sued with the ESPuno Pi Zero?
+## Can a Raspberry PiHat be used with the ESPuno Pi Zero?
 
 Yes.  The I2C and SPI bus are directly connected to the ESP32-C6.
 
@@ -40,7 +40,9 @@ The WS2812 RGB LED can be driven to provide a full colour range, not just Reg, G
 
 ## What is the User Button used for?
 
-The User button is connected to a GPIO 9 and can be used to force the board into programming/flashing mode, or be used a general User Button.  It can also be used for initiate OTA (Over The Air), updates, depending on the firmware flashed.
+The User button is connected to a GPIO 9 and can be used to force the board into programming/flashing mode, or be used a general User Button.  
+
+It can also be used for initiate OTA (Over The Air), updates, depending on the firmware flashed.
 
 ## Are the Mounting Holes Grounded?
 
@@ -48,7 +50,7 @@ All of the mounting holes are connected to the boards ground.
 
 ## Do I need an interface to connect my DMX lights to the board?
 
-No you do not.  You can directly wire the RS-485 interface (Aa and B), to the DMX XLR Interface.  [Further information.](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/DMX-Lighting-Control)
+No you do not.  You can directly wire the RS-485 interface (A and B), to the DMX XLR Interface.  [Further information.](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/DMX-Lighting-Control)
 
 ## Can I power the ESPuno Pi Zero from 3V3?
 
