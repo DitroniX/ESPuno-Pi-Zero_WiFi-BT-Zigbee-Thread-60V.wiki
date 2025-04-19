@@ -86,5 +86,13 @@ Depending on your design, you could interface up to 17 SPI devices from the avai
 
 Yes, the board has a common I2C bus.
 
+## Can I use the IPEM PiHat, or IPEM PiHat Lite, on the ESPuno Pi Zero?
 
+Yes you can.
+
+You can directly plug in the IPEM PiHat, or multiple IPEM PiHat Lite's, onto the Pi Header.
+
+A variant of the FLiX firmware is being developed, which can be used as a basic for controlling the IPEM PiHat or IPEM PiHat Lite boards.
+
+This can be found on my GitHub pages.
 
