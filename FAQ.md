@@ -113,3 +113,20 @@ Not all Raspberry Pi pins are connected to the ESP32-C6 GPIOs, so only those tha
 
 ESP32-C6 provides 8 flexible glitch filters, any of the GPIO’s can be configured to a glitch filter.  This is disabled by default and has to be enabled by calling [gpio_glitch_filter_enable()](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/api-reference/peripherals/gpio.html#_CPPv425gpio_glitch_filter_enable27gpio_glitch_filter_handle_t).
 
+## Do I need Pull-Ups on the Grove I2C Interface?
+
+The I2C bus on he ESPuno Pi Zero also ready has pull up resistors to 3V3, so you do not need to add any more. to your Grove accessory boards.
+
+## Do I need Pull-Ups on the Pi Header SPI Interface?
+
+The SPI bus, and Chip Select Lines, on the ESPuno Pi Zero also ready has pull up resistors to 3V3, so you do not need to add any more.
+
+## Can I Plug the USB into my computer and still power the ESPuno Pi Zero from a higher voltage DC input?
+
+You can safely use either, or both Type C USBs, and also power the board from an external higher voltage DC input.  Each DC path (5V), is protected via a Schottky barrier diode
+
+## Will a U.FL version of the ESP32-C6 be available?
+
+In short yes.  The ESP32-C6-MINI-1U-N4 version of the ESPuno Pi Zero board, is going to be available, as soon as stock is available.  Hopefully before the end of the pledging period.
+
+
