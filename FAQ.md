@@ -70,7 +70,6 @@ Yes you can power the board directly from 5V, to either:
  - The Pi Header 5V, pins 2 or 4
 
 Using either the Grove Interface connector or the Pi Header, you power the board directly from an external 3V3. 
-The only component which will not function, is the RGB LED, as this needs 5V.
 
 ## How may SPI connections do I have?
 
