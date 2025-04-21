@@ -20,5 +20,7 @@ Peripherals examples
 * https://tasmota.github.io/docs/Zigbee/
 * https://tasmota.github.io/docs/Smart-Meter-Interface/
 * https://tasmota.github.io/docs/Buttons-and-Switches/
+* https://tasmota.github.io/docs/ADC/
+* https://tasmota.github.io/docs/ArtNet/
 
 
