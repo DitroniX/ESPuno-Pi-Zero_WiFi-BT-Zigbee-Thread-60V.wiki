@@ -127,6 +127,8 @@ You can safely use either, or both Type C USBs, and also power the board from an
 
 ## Will a U.FL version of the ESP32-C6 be available?
 
-In short yes.  The ESP32-C6-MINI-1U-N4 version of the ESPuno Pi Zero board, is going to be available, as soon as stock is available.  Hopefully before the end of the pledging period.
+In short yes.  
 
+The ESP32-C6-MINI-1U-H4 version of the ESPuno Pi Zero board, is now available as a reward.   This is supplied complete with a IPEX to SMA pigtail and antenna.
 
+If you wish, you can use the pigtail cable to connect to your own 2.4 GHz antenna via a SMA coax connector.
