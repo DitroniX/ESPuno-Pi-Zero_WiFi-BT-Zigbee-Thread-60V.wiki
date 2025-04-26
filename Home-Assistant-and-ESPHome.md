@@ -25,12 +25,12 @@ A simple workaround has been detailed below which will enable you to easily use 
 - Click [ESPHome Builder]
 - Click [Add New Device]
 - Click [Continue]
-- Enter Config Name [Test]
+- Enter Config Name [such as 'test']
 - Click [Next]
 - Select [ESP32]
 - Click [SKIP]
 
-This will create a *.yaml* file within ESPHome Builder.
+This will create a *_test_.yaml* file within ESPHome Builder.
 - Click [Edit]
 
 Replace
