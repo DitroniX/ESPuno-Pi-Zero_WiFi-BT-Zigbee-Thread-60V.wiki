@@ -64,6 +64,73 @@ Then in your code all you need to do is ensure that the below is included.
 	ssid: !secret wifi_ssid
 	password: !secret wifi_password
 
+### Compiling and Flashing
+
+You can compile your yaml code within ESPHome.
+
+Ensure you have Saved your code.
+* In top right of the editor, click [SAVE]
+
+You now want to compile your code into a .bin file which can then be flashed to the ESPuno Pi Zero.
+* In top right of the editor, click [INSTALL]
+* Click [Manual Download]
+
+This will compile your code and enable a manual install using the '[Web-ESPHome](https://web.esphome.io/?dashboard_install)' Flashing tool.
+
+Once successfully compiled, you will be asked 'What version do you want to download?  
+* Select [Factory Format]
+
+This will then download a file, such as *test.bin* into your computer *Downloads Folder.*
+* Bottom right corner, click [Close]
+
+You now need to:
+
+* Click [HERE](https://web.esphome.io/?dashboard_install) to open Web Installer
+
+Ensure your **ESPuno Pi Zero** is connected to your computer (use right hand Type C socket). This should then open up a COM port.
+
+* In ESPHome Web, click [Connect]
+* Highlight (click), the COM Port of the **ESPuno Pi Zero** board.
+* Click the [Connect] Button
+* Click the [Install] Link , to install the downloaded *test.bin* file.
+* Click [Choose File] and select the downloaded *test.bin* file.
+* Click [Install]
+ 
+The connecting 'circle' will then show and should automatically start to upload the file to the board.
+In the event it taking a long time:
+
+* Simply press and hold the [left] button, on the board
+* Briefly press the [right] reset button for a second
+* Let go of the [left] button 
+
+This will force the board in to flashing mode.  Installing will take around 2 minutes.
+
+*NB: The ESPHome web installer can sometimes take 20-30 seconds to initiate the erasing and flashing sequence.*
+
+### View the **ESPuno Pi Zero** Web Page.
+
+In the ESPHome Builder, on the code dash, you will see a [Visit] button.
+
+Clicking this should open up the web page running on the board.  If not, then the board may not have connected to your WiFi.   Please recheck the code.
+
+_The below is an example using the ESPuno Pi Zero Test Code_
+
+![enter image description here](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20Home%20Assistant%20Web%20Page.png)
+
+### View the Board in Dashboard
+
+*NB. In ESPHome web installer, following flashing the board, you may need to press reset button to force a board reset.*  
+
+In Home Assistant:
+
+* Click the [Settings] Link (Bottom Left of screen)
+* Click [Devices and Services]
+
+This should show the discovered page.
+
+
+
+
 
 ###  Example Code
 
