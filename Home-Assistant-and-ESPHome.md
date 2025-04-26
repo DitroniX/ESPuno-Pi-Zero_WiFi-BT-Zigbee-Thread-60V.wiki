@@ -107,6 +107,17 @@ This will force the board in to flashing mode.  Installing will take around 2 mi
 
 *NB: The ESPHome web installer can sometimes take 20-30 seconds to initiate the erasing and flashing sequence.*
 
+### WiFi Flashing (OTA)
+Once the board has been flashed, you should be able to:
+
+* Edit the YAML
+* Click [Save]
+* Click [Install]
+* Click [Wirelessly]
+
+Upon compilation, if configured correctly, the installer should then automatically flash the ESPuno Pi Zero.
+
+
 ### View the **ESPuno Pi Zero** Web Page.
 
 In the ESPHome Builder, on the code dash, you will see a [Visit] button.
