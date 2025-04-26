@@ -1,3 +1,5 @@
+_Preliminary Information_
+
 The **ESPuno Pi Zero** board can be easily integrated into [Home Assistant](https://www.home-assistant.io/), using [ESPHome](https://esphome.io/).
 
 ### Install Home Assistant
@@ -56,7 +58,7 @@ It is advisable to setup your WiFi Access Point or Router in the 'Secrets' area.
 
 From the ESPHome Builder page, simply Click [Secrets] in the top right corner and complete the information.
 
-Then in your code all you need to do is ensure that the below is included in your code.
+Then in your code all you need to do is ensure that the below is included.
 
 	wifi:
 	ssid: !secret wifi_ssid
