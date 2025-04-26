@@ -50,19 +50,19 @@ _With_
 
 This will give the basic structure to be able to compile the yaml code and be able to flash to the ESPuno Pi Zero board.
 
+### WiFi
+
+It is advisable to setup your WiFi Access Point or Router in the 'Secrets' area.  This will make coding so much easier and quicker.
+
+From the ESPHome Builder page, simply Click [Secrets] in the top right corner and complete the information.
+
+Then in your code all you need to do is ensure that the below is included in your code.
+
+	wifi:
+	ssid: !secret wifi_ssid
+	password: !secret wifi_password
+
+
 ###  Example Code
 
 Some example code will be posted into the [code area](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/tree/main/Code).
-
-
-
-
-
-
-
-
-
-
-
-
-
