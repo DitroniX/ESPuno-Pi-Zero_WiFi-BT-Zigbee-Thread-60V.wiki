@@ -143,4 +143,14 @@ Both versions of the board are functionally exactly the same.  However, dependin
 * **ESPuno  Pi Zero (U.FL Antenna)**
  - This variant is intended for projects where you may put the ESPuno Pi Zero board in a metal enclosure, or need greater range to the wireless access point or router.
 
- - The small pigtail U.FL/IPEX to SMA cable can be chassis, or enclosure, mounted, so allowing you to attach the small antenna away from the board, or connect low loss coax to another external antenna.
+ - The small pigtail U.FL/IPEX to SMA cable can be chassis, or enclosure, mounted, so allowing you to attach the small antenna away from the board, or connect low loss coax ao another external antenna.
+
+## What make this SDK different stand-out?
+
+* Ability to directly, and safely, operate from High Voltage DC, other that having to be 3V3 or 5V.
+* The ESP32-C6 with powerful Radio module
+* Included RS-485 Interface
+* Included Grove Interface
+* Included Pi Header to take advantage of exiting PiHat's
+* Ability to have a U.FL/IPEX version of the board, to facilitate an external antenna for metal enclosures, or increased wireless operating range.
+
