@@ -145,7 +145,7 @@ Both versions of the board are functionally exactly the same.  However, dependin
 
  - The small pigtail U.FL/IPEX to SMA cable can be chassis, or enclosure, mounted, so allowing you to attach the small antenna away from the board, or connect low loss coax ao another external antenna.
 
-## What make this SDK different stand-out?
+## What makes this SDK stand-out from other dev kits?
 
 * Ability to directly, and safely, operate from High Voltage DC, other that having to be 3V3 or 5V.
 * The ESP32-C6 with powerful Radio module
