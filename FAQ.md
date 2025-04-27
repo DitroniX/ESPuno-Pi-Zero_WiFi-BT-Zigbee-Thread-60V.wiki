@@ -147,10 +147,10 @@ Both versions of the board are functionally exactly the same.  However, dependin
 
 ## What makes this SDK stand-out from other dev kits?
 
-* Ability to directly, and safely, operate from High Voltage DC, other that having to be 3V3 or 5V.
-* The ESP32-C6 with powerful Radio module
+* Ability to directly, and safely, powered from High Voltage DC, other that having to be 3V3 or 5V
+* A compact ESP32-C6 SDK with powerful Radio module
 * Included RS-485 Interface
 * Included Grove Interface
-* Included Pi Header to take advantage of exiting PiHat's
-* Ability to have a U.FL/IPEX version of the board, to facilitate an external antenna for metal enclosures, or increased wireless operating range.
+* Included Pi Header to take advantage of other existing PiHat's
+* Ability to have a U.FL/IPEX version of the board, to facilitate an external antenna for metal enclosures, or increased wireless operating range
 
