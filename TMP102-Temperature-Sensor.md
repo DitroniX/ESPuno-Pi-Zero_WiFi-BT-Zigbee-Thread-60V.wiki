@@ -19,7 +19,7 @@ Control of the TMP102 is via I2C.  The address is 0x4A.
 
 ### GPIO
 
-The //Alert output, from the TMP102 Pin 3, is connected to GP17 on the PCA9671.  This is pulled HIGH by default.
+The /Alert output, from the TMP102 Pin 3, is connected to GP17 on the PCA9671.  This is pulled HIGH by default.
 
 This outputs primary function is an Active LOW Output upon a preset temperature Alert.
 
