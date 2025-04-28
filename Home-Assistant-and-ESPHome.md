@@ -126,7 +126,11 @@ Clicking this should open up the web page running on the board.  If not, then th
 
 _The below is an example using the ESPuno Pi Zero Test Code_
 
-![enter image description here](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20Home%20Assistant%20Web%20Page.png)
+![ESPuno Pi Zero Test Code](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20Home%20Assistant%20Web%20Page.png)
+
+![ESPuno Pi Zero Test Code](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20ESPHome%20Capture%201.png)
+
+![ESPuno Pi Zero Test Code](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20ESPHome%20Capture%202.png)
 
 ### View the Board in Dashboard
 
