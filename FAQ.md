@@ -140,10 +140,10 @@ Both versions of the board are functionally exactly the same.  However, dependin
 * **ESPuno Pi Zero (Standard PCB Antenna)**
  - This is ideal for local projects that are for example, in the home or office.  All relatively local the the wireless access point or router.
 
-* **ESPuno  Pi Zero (U.FL Antenna)**
+* **ESPuno  Pi Zero (U.FL/IPEX Antenna)**
  - This variant is intended for projects where you may put the ESPuno Pi Zero board in a metal enclosure, or need greater range to the wireless access point or router.
 
- - The small pigtail U.FL/IPEX to SMA cable can be chassis, or enclosure, mounted, so allowing you to attach the small antenna away from the board, or connect low loss coax ao another external antenna.
+ - The small pigtail U.FL/IPEX to SMA cable can be chassis, or enclosure, mounted, so allowing you to attach the small antenna away from the board, or connect low loss coax to another external antenna.
 
 ## What makes this SDK stand-out from other dev kits?
 
