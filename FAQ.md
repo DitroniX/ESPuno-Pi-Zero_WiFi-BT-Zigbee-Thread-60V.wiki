@@ -129,9 +129,11 @@ You can safely use either, or both Type C USBs, and also power the board from an
 
 In short yes.  
 
-The ESP32-C6-MINI-1U-H4 version of the ESPuno Pi Zero board, is now available as a reward.   This is supplied complete with a IPEX to SMA pigtail and antenna.
+The ESP32-C6-MINI-1U-H4 version of the ESPuno Pi Zero board, is now available.   This is supplied complete with a IPEX **MHF4 **to SMA pigtail and antenna.
 
 If you wish, you can use the pigtail cable to connect to your own 2.4 GHz antenna via a SMA coax connector.
+
+_**NB. The IPEX MHF4 is a SMALL U.FL connector and not the standard U.FL.**_
 
 ## What are the differences between the 2 different antenna types on the ESPUno Pi Zero?
 
