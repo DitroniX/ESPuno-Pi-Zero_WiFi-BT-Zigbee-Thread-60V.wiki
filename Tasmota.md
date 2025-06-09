@@ -2,7 +2,9 @@ Tasmota support for the ESPuno Pi Zero board.
 
 ### Firmware
 
-Below is an example using the default tasmota32c6.bin firmware. Normal configuration are then required for the boards other devices, as needed.
+Below is an example using the default tasmota32c6.bin firmware. This will also configure the RGB LED. 
+
+Normal configuration(s) are then required for the boards other devices, as needed.
 
 ![](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20Tasmota.png)
 
