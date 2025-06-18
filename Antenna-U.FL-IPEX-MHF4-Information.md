@@ -15,8 +15,9 @@ The ESPuno Pi Zero U.FL variant has an ESP32-C6-MINI-1U-H4 fitted, this has a sp
 
 The U.FL IPEX MHF4 coax connector is designed for compact designs and the ESP32-C6-MINI-1U-H4 is such as device.
 
-The antenna connector on the ESP32-C6-MINI-1U is delicate and can be easily damaged.
-The antenna connector is made of soft copper and designed to provide an excellent RF connection.
+* The antenna connector on the ESP32-C6-MINI-1U is delicate and can be easily damaged.
+* The antenna connector is made of soft copper and designed to provide an excellent RF connection.
+* The antenna connector is NOT designed to be reused.
 
 ## Important
 
@@ -39,8 +40,14 @@ When fitting the pigtail connector to the ESP32-C6-MINI-1U, you MUST
  - 
 **Note**: If you try and fit the female plug at a slight angle and press down, or force it on, it will misshapen the soft copper outer shell or the center  socket. **The pigtail connector MUST not be reused.**
 
-![enter image description here](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/IPEX%20Fitting%201.jpg)
+Check Alignment
 
-![enter image description here](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/IPEX%20Fitting%202.jpg)
+![Check Alignment](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/IPEX%20Fitting%201.jpg)
 
-![enter image description here](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/IPEX%20Fitting%203.jpg)
+Gently Press Down with a Flat End
+
+![Gently Press Down with a Flat End](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/IPEX%20Fitting%202.jpg)
+
+Fitted Correctly is should Slightly Swivel but Hold
+
+![Fitted Correctly is should Slightly Swivel but Hold](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/IPEX%20Fitting%203.jpg)
