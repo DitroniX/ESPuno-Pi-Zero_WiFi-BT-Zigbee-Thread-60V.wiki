@@ -36,8 +36,8 @@ When fitting the pigtail connector to the ESP32-C6-MINI-1U, you MUST
  - Ensure the connector is correctly aligned
  - Ensure the connector is horizontal to the male socket and not angled
  - **Gently, and very slightly**, press the top of the connector with a 'flat' tool, such as an a alley key end, so that the female plug aligns straight and connects first time.
- - You will NOT hear a click or sound to say it is fitted.  So do not over press down.
- - 
+ - You will not probably hear a click, or sound, to say it is fitted.  So do not over press down.
+ 
 **Note**: If you try and fit the female plug at a slight angle and press down, or force it on, it will misshapen the soft copper outer shell or the center  socket. **The pigtail connector MUST not be reused.**
 
 Check Alignment
