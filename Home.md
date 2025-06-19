@@ -7,9 +7,8 @@ The **ESPuno Pi Zero**, is a pin compatible Raspberry Pi ESP32 Controller and Em
 ESPuno Pi Zero - Pre-Production
 ![ESPuno Pi Zero - Pre-Production](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20Production%20-%20Angled.jpg)
 
-ESPuno Pi Zero - Pre-Production (final board will be black)  Note: The antenna RF connector is an IPEX/MHF4, smaller than a standard IPEX.
-![ESPuno Pi Zero - U.FL Pre-Production](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20U.FL%20-%20Preproduction.jpg)
-
+ESPuno Pi Zero - The antenna RF connector is an IPEX/MHF4, smaller than a standard IPEX.
+![ESPuno Pi Zero - U.FL MHF4](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20MHF4.jpg)
 
 The Raspberry Pi GPIO's are controlled and driven from the ESP32-C6 and GPIO Expander, so bringing Raspberry Pi PiHat's and Breakout boards to the Arduino Embedded controller world.
 
