@@ -12,7 +12,7 @@ The ESPuno Pi Zero U.FL variant has an ESP32-C6-MINI-1U-H4 fitted, this has a sp
 
 ![](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20MHF4.jpg)
 
-### U.FL IPEX MHF4
+### U.FL IPEX MHF3
 
 ![](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20MHF4%20Close%20Up.jpg)
 
