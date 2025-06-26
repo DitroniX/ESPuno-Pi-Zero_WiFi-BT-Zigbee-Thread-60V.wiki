@@ -32,7 +32,7 @@ If you try to fit a standard U.FL, it WILL damage the ESP32-C6-MINI-1U module an
 
 If you force the correct IPEX MHF3 connector on the top of the ESP32-C6-MINI-1U, it could easily crush or damage one, or other connectors.
 
-![](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/IPEX%20MHF4%20Connector%20Damage%20Examples.jpg)
+![](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/IPEX%20MHF3%20Connector%20Damage%20Examples.jpg)
 
 ## Fitting the Pigtail
 
