@@ -133,7 +133,7 @@ The ESP32-C6-MINI-1U-H4 version of the ESPuno Pi Zero board, is now available.  
 
 If you wish, you can use the pigtail cable to connect to your own 2.4 GHz antenna via a SMA coax connector.
 
-_**NB. The IPEX MHF4 is a SMALL U.FL connector and not the standard U.FL.**_
+_**NB. The IPEX MHF3 is a SMALL U.FL connector and not the standard U.FL.**_
 
 ## What are the differences between the 2 different antenna types on the ESPUno Pi Zero?
 
@@ -142,7 +142,7 @@ Both versions of the board are functionally exactly the same.  However, dependin
 * **ESPuno Pi Zero (Standard PCB Antenna)**
  - This is ideal for local projects that are for example, in the home or office.  All relatively local the the wireless access point or router.
 
-* **ESPuno  Pi Zero (U.FL/IPEX Antenna)**
+* **ESPuno  Pi Zero (U.FL/IPEX MHF4 Antenna)**
  - This variant is intended for projects where you may put the ESPuno Pi Zero board in a metal enclosure, or need greater range to the wireless access point or router.
 
  - The small pigtail U.FL/IPEX to SMA cable can be chassis, or enclosure, mounted, so allowing you to attach the small antenna away from the board, or connect low loss coax to another external antenna.
