@@ -5,6 +5,8 @@
 
 The ESPuno Pi Zero U.FL variant has an ESP32-C6-MINI-1U-H4 fitted, this has a special miniature U.FL IPEX **_MHF4_** RF coax connector.
 
+****Important Note: 26th June 2025.  It has come to light that although MHF4 was specified and indeed fits, the slightly deeper MHF3 is the one to use.  MHF3 pigtails have been ordered for testing in next couple of days.****
+
 ![](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20MHF4.jpg)
 
 ### U.FL IPEX MHF4
