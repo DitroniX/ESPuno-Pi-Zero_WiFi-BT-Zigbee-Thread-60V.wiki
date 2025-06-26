@@ -3,7 +3,7 @@
 
 ## ESPuno Pi Zero U.FL
 
-The ESPuno Pi Zero U.FL variant has an ESP32-C6-MINI-1U-H4 fitted, this has a special miniature U.FL IPEX **_MHF4_** RF coax connector.
+The ESPuno Pi Zero U.FL variant has an ESP32-C6-MINI-1U-H4 fitted, this has a special miniature U.FL IPEX **_MHF3_** RF coax connector.
 
 ****Important Note: 26th June 2025.  It has come to light that although MHF4 was specified and indeed fits, the slightly deeper MHF3 is the one to use.  MHF3 pigtails have been ordered for testing in next couple of days.****
 
@@ -30,7 +30,7 @@ The U.FL IPEX MHF4 coax connector is designed for compact designs and the ESP32-
 
 If you try to fit a standard U.FL, it WILL damage the ESP32-C6-MINI-1U module antenna connector.
 
-If you force the correct IPEX MHF4 connector on the top of the ESP32-C6-MINI-1U, it could easily crush or damage one, or other connectors.
+If you force the correct IPEX MHF3 connector on the top of the ESP32-C6-MINI-1U, it could easily crush or damage one, or other connectors.
 
 ![](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/IPEX%20MHF4%20Connector%20Damage%20Examples.jpg)
 
