@@ -5,7 +5,7 @@
 
 The ESPuno Pi Zero U.FL variant has an ESP32-C6-MINI-1U-H4 fitted, this has a special miniature U.FL IPEX **_MHF3_** RF coax connector.
 
-****Important Note: 26th June 2025.  It has come to light that although MHF4 was specified and indeed fits, the slightly deeper MHF3 is the one to use.  MHF3 pigtails have been ordered for testing in next couple of days.****
+****Important Note: 26th June 2025.  It has come to light that although MHF4 was previously specified and indeed fits, the slightly deeper MHF3 is the one to use.  [Further Info](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/discussions/2)
 
 * MHF3 has a Mating Height of 1.6mm
 * MHF4 has a Mating Height of 1.2mm
@@ -18,7 +18,7 @@ The ESPuno Pi Zero U.FL variant has an ESP32-C6-MINI-1U-H4 fitted, this has a sp
 
 ![](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/IPEX%20U.FL%20MHF4%20RF%20Connector.jpg)
 
-The U.FL IPEX MHF4 coax connector is designed for compact designs and the ESP32-C6-MINI-1U-H4 is such as device.
+The U.FL IPEX MHF3 coax connector is designed for compact designs and the ESP32-C6-MINI-1U-H4 is such as device.
 
 * The antenna connector on the ESP32-C6-MINI-1U is delicate and can be easily damaged.
 * The antenna connector is made of soft copper and designed to provide an excellent RF connection.
@@ -56,3 +56,10 @@ Gently Press Down with a Flat End
 Fitted Correctly is should Slightly Swivel but Hold
 
 ![Fitted Correctly is should Slightly Swivel but Hold](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/IPEX%20Fitting%203.jpg)
+
+With the MHF3 Fitted
+
+![](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20with%20MHF3%20Connector%20Close%20Up.jpg)
+
+![](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20with%20MHF3%20Connector.jpg)
+
