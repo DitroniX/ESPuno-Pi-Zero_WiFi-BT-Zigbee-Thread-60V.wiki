@@ -8,7 +8,7 @@ _Tip: You could KEEP the RS-485 port active, for example if using DMX control, a
 
 **Board Changes**
 
-First you will need to carefully cut two tracks on the bottom of the board and then solder two tracks.  This diverts the TXD and RXD from the RS-485 to the Pi Header.
+First you will need to carefully cut two tracks on the bottom of the board and then solder two pads.  This diverts the TXD and RXD from the RS-485 to the Pi Header.
 
 ![](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20SAM2695%20UART.jpg)
 
