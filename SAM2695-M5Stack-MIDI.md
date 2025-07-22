@@ -4,6 +4,8 @@ The ESPuno Pi Zero lends itself ideal for MIDI and Music applications.
 
 In this Wiki we simply reconfigure the ESP32-C6 UART from the RS-485 to the Pi Header and then connect it to a SAM2695 Synth chip.
 
+_Tip: You could KEEP the RS-485 port active, for example is using DMX control, and use the UART 0 port instead as either can be configured to the Pi GPIO14/15.  Then use the built in Espressif WinUSB Type C port for programming._
+
 **Board Changes**
 
 First you will need to carefully cut two tracks on the bottom of the board and then solder two tracks.  This diverts the TXD and RXD from the RS-485 to the Pi Header.
