@@ -22,6 +22,7 @@ Connections for the RS-485 control are:
 
 * RS-485 RXD	> ESP32-C6 GP04
 * RS-485 TXD	 > ESP32-C6 GP05
+* RS-485 EN	 > ESP32-C6 GP23
 
 _Example config code for this could be:_
 
