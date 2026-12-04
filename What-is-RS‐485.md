@@ -16,7 +16,7 @@ RS-485 is a form of serial communications protocol, similar to RS-232 but with t
 * Requires a termination resistor at both ends of the line.  This minimises signal reflection and is typically 120 ohms each end
 * Devices in-between the two end devices, do not a termination resistor fitted
 * Correct name for the standard is actually TIA-485-A, but it is commonly known as RS-485
-* Maybe used with many different protocols, such as Modbus or ASCII
+* May be used with many different protocols, such as Modbus or ASCII
 * Uses symmetric signaling
 * Typical connections are marked A and B and the wires are not crossed over.  It is important that all device A’s are connected to the same electrical wire and equally it is important that B’s are all connected to the same electrical wire
 

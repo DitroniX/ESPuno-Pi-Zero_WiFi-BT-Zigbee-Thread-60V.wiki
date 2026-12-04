@@ -27,6 +27,6 @@ The connections are:
 
 * Pin 4	GND
 
-Further information on Grove Ecosystem maybe found [Grove Ecosystem](https://wiki.seeedstudio.com/Grove_System/)
+Further information on Grove Ecosystem may be found [Grove Ecosystem](https://wiki.seeedstudio.com/Grove_System/)
 
 
