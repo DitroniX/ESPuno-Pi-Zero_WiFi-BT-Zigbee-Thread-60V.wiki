@@ -156,3 +156,5 @@ This should show the discovered page.
 ##  Example Code
 
 Some example code will be posted into the [code area](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/tree/main/Code).
+
+[DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

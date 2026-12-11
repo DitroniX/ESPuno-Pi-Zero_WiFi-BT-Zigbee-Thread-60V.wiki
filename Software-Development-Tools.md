@@ -23,3 +23,5 @@ The ESPuno Pi Zero, ESP32-C6 development is supported on the following examples,
 * Visual Studio Code(VS Code 2024)
 * VisualGDB
 * VSCode (with Platform IO)
+
+[DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
