@@ -22,7 +22,7 @@ You are able to write Arduino or ESP32 code to communicate with PiHats, in much 
 
 ## What voltage does the RS-485 Interface run at?
 
-The RS-485 UART is powered from 3V3.  The [RS-485 Interface](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/ESPuno-Pi-Zero-RS%E2%80%90485) itself, is capable of working with external devices from -7V to +12V.
+The RS-485 UART is powered from 3V3.  The [RS-485 Interface](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS%E2%80%90485.html) itself, is capable of working with external devices from -7V to +12V.
 
 ## What is the RS-485 Ground for?
 
@@ -50,7 +50,7 @@ All of the mounting holes are connected to the boards ground.
 
 ## Do I need an interface to connect my DMX lights to the board?
 
-No you do not.  You can directly wire the RS-485 interface (A and B), to the DMX XLR Interface.  [Further information.](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/DMX-Lighting-Control)
+No you do not.  You can directly wire the RS-485 interface (A and B), to the DMX XLR Interface.  [Further information.](https://ditronix.github.io/projects/espuno-pi-zero/DMX-Lighting-Control.html)
 
 ## Can I power the ESPuno Pi Zero from 3V3?
 
@@ -97,13 +97,13 @@ This can be found on my GitHub pages.
 
 ## Is the RS-485 ESD and Transient Voltage Protected
 
-The [RS-485 interface UART](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/ESPuno-Pi-Zero-RS%E2%80%90485) is protected up to ± 20 kV.
+The [RS-485 interface UART](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS%E2%80%90485.html) is protected up to ± 20 kV.
 
 It also has a secondary protection TVS (Transient Voltage Suppressor), connected directly across the A and B, to the Ground Connection.  This provides a current peak pulse protection of 17A at 10/1000us.
 
 ## Is the RS-485 Interface Short Circuit Protected?
 
-The [RS-485 interface](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/ESPuno-Pi-Zero-RS%E2%80%90485) UART provides Open, Short and Idle Bus Protection.
+The [RS-485 interface](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS%E2%80%90485.html) UART provides Open, Short and Idle Bus Protection.
 
 ## Does the Pi Header have any noise filters on the GPIOs
 

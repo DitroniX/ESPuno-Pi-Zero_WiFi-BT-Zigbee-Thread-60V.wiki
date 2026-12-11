@@ -15,7 +15,7 @@
 	 - External 5-60V DC 
 		 - Battery
 		 - Solar Panels
- - [RS-485](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/ESPuno-Pi-Zero-RS%E2%80%90485) Interface
+ - [RS-485](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS%E2%80%90485.html) Interface
 	 - Industry Standard MODBUS
  - PCA9671 GPIO Expander
  	 - Pi Header Inputs and Outputs

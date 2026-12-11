@@ -26,9 +26,9 @@ The device used is a NXP Semicon, PCA9671 GPIO Expander.
 
 ### **Mapping**
 
-The pin mapping between the ESP32-C6 and the PCA9671 GPIO Expander can be found [here](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Pin-Mapping-Matrix)
+The pin mapping between the ESP32-C6 and the PCA9671 GPIO Expander can be found [here](https://ditronix.github.io/projects/espuno-pi-zero/Pin-Mapping-Matrix.html)
 
-The Header Connections and Mapping information, can be found [here](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Header-Connections-and-Mapping)
+The Header Connections and Mapping information, can be found [here](https://ditronix.github.io/projects/espuno-pi-zero/Header-Connections-and-Mapping.html)
 
 ### **Stacking**
 

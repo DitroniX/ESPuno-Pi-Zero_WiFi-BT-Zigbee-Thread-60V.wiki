@@ -10,4 +10,4 @@ Examples of native development board drivers which supports ESPuno Pi Zero UART 
 ESPuno Pi Zero can be configured to these environment / board examples
 adafruit_feather_esp32c6  or  esp32-c6-devkitm-1
 
-[Further details can be found here](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/PlatformIO-Configuration)
+[Further details can be found here](https://ditronix.github.io/projects/espuno-pi-zero/PlatformIO-Configuration.html)
