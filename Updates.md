@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 -   25-06-27 - To confirm, the ESP32-C6-MINI-1U does use the IPEX MHF3 RF Connector.
 
--   25-06-26 - Updates on U.FL MHFx Version. Initial information was for MHF4.  However, it appears that IPEM MHF3 is required.   Even though MHF4 does fit, MHF3 is very slightly larger.  Test will take place to confirm.
-
 ## Repository update history
+
+-   25-06-26 - Updates on U.FL MHFx Version. Initial information was for MHF4.  However, it appears that IPEM MHF3 is required.   Even though MHF4 does fit, MHF3 is very slightly larger.  Test will take place to confirm.
 
 -   25-06-20 - Both Variants of ESPuno Pi Zero are now available on [EBay](https://www.ebay.co.uk/sch/i.html?_nkw=ESPuno+Pi+Zero) for purchase.
 
