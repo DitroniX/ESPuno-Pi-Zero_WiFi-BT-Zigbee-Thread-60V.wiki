@@ -1,3 +1,5 @@
+[Read the project updates](Updates).
+
 Welcome to the **ESPuno Pi Zero** wiki!
 
 **ESPuno Pi Zero** is a STEM Maker and Developer SDK board based on an Espressif ESP32-C6, featuring a wide operating voltage of 5-60V DC, powerful radio module and wrapped in a compact mechanical Pi Zero form.
