@@ -63,3 +63,7 @@ When a signal is sent down a cable there will be a reflection voltage which retu
 The **ESPuno Pi Zero** has a built-in end of line 120-ohm termination resistor, fitted as standard.
 
 In normal operation, the **ESPuno Pi Zero** would be expected to be at one end of the line.  However, if this is not the case, you may make use of a PCB Pad jumper, to disable the line resistor.  Simply cut the jumper pad track to disable the resistor, or solder the jumper pad to re-enable the termination resistor.
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

@@ -10,3 +10,7 @@ To ‘recycle’ the filter, you can call [gpio_del_glitch_filter()](https://doc
 
 Please note, before deleting the filter, you should disable it first by calling [gpio_glitch_filter_disable()](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/api-reference/peripherals/gpio.html#_CPPv426gpio_glitch_filter_disable27gpio_glitch_filter_handle_t).
 Further examples to follow.
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

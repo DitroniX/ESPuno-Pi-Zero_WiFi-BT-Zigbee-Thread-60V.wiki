@@ -45,3 +45,7 @@ Using the [PGEZ PCA9671 GPIO Expander Zero](https://github.com/DitroniX/PGEZ-PCA
 [PCF8575 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCF8575.pdf)
 
 [MCP23017 Datasheet](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf)
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
