@@ -36,14 +36,14 @@ The fitted components, selected jumpers, and board revision determine the availa
 
 ## Interface and component references
 
-- [ESPuno Pi Zero RS‐485](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/ESPuno-Pi-Zero-RS%E2%80%90485)
+- [ESPuno Pi Zero RS-485](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/ESPuno-Pi-Zero-RS-485)
 - [Firmware Development Drivers Framework](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Firmware-Development-Drivers-Framework)
 - [GPIO Glitch Filter](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/GPIO-Glitch-Filter)
 - [I2C Interface](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/I2C-Interface)
 - [PCA9671 GPIO Expander](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/PCA9671-GPIO-Expander)
 - [Pin Mapping Matrix](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Pin-Mapping-Matrix)
 - [TMP102 Temperature Sensor](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/TMP102-Temperature-Sensor)
-- [What is RS‐485](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/What-is-RS%E2%80%90485)
+- [What is RS-485](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/What-is-RS-485)
 
 ## Firmware and libraries
 

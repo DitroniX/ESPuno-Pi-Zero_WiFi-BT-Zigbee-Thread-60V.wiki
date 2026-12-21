@@ -1,4 +1,4 @@
-## [RS-485](https://ditronix.github.io/projects/espuno-pi-zero/What-is-RS%E2%80%90485.html) Controller
+## [RS-485](https://ditronix.github.io/projects/espuno-pi-zero/What-is-RS-485.html) Controller
 
 The **ESPuno Pi Zero** uses a ChipAnalog CS485 device, which supports the following features:
 
