@@ -38,7 +38,7 @@ Using the [PGEZ PCA9671 GPIO Expander Zero](https://github.com/DitroniX/PGEZ-PCA
 
 ### **Datasheets**
 
-[PCA9671 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20Datasheet.pdf)
+[PCA9671 Datasheet](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Datasheets/PCA9671%20Datasheet.pdf)
 
 [PCA9671 Datasheet](https://www.nxp.com/docs/en/data-sheet/PCA9671.pdf)
 
